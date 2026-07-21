@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Raghav Bhargava — B.Tech CSE (AI/DS) Student | AI/ML Developer | Portfolio showcasing projects, skills, and achievements in Artificial Intelligence and Data Science.">
+  <meta name="keywords" content="Raghav Bhargava, portfolio, CSE, AI, Data Science, Machine Learning, developer, B.Tech">
+  <meta name="author" content="Raghav Bhargava">
+  <title>Raghav Bhargava — AI/DS Developer Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>💻</text></svg>">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==============================
+       BOOT SCREEN
+       ============================== -->
+  <div id="boot-screen">
+    <div id="boot-lines-container"></div>
+    <button class="skip-boot" id="skip-boot" aria-label="Skip boot animation">[PRESS ANY KEY TO SKIP]</button>
+  </div>
+
+  <!-- ==============================
+       NAVIGATION
+       ============================== -->
+  <nav id="navbar" class="hidden" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" id="nav-logo"></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" data-section="about">About</a></li>
+        <li><a href="#education" data-section="education">Education</a></li>
+        <li><a href="#skills" data-section="skills">Skills</a></li>
+        <li><a href="#projects" data-section="projects">Projects</a></li>
+        <li><a href="#leetcode" data-section="leetcode">LeetCode</a></li>
+        <li><a href="#internship" data-section="internship">Internship</a></li>
+        <li><a href="#achievements" data-section="achievements">Awards</a></li>
+        <li><a href="#contact" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==============================
+       HERO SECTION
+       ============================== -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="crt-frame">
+        <div class="crt-screen">
+          <img src="" alt="" id="profile-img">
+        </div>
+      </div>
+      <div class="hero-text">
+        <div class="hero-greeting">> Hello, World! I'm</div>
+        <h1 class="hero-name" id="hero-name"></h1>
+        <p class="hero-title" id="hero-title"></p>
+        <span class="hero-typed" id="typed-text"></span>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-retro">[ VIEW PROJECTS ]</a>
+          <a href="" class="btn-retro green" target="_blank" rel="noopener" id="cv-btn">[ DOWNLOAD CV ]</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pixel-divider"></div>
+
+  <!-- ==============================
+       ABOUT SECTION
+       ============================== -->
+  <section id="about" class="section section-hidden">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// who am i</span>
+        <h2 class="section-title">ABOUT_ME</h2>
+      </div>
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <span class="terminal-dot red"></span>
+          <span class="terminal-dot yellow"></span>
+          <span class="terminal-dot green"></span>
+          <span class="terminal-title">raghav@portfolio:~</span>
+        </div>
+        <div class="terminal-body" id="about-terminal"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pixel-divider"></div>
+
+  <!-- ==============================
+       EDUCATION SECTION
+       ============================== -->
+  <section id="education" class="section section-hidden">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// academic journey</span>
+        <h2 class="section-title">EDUCATION</h2>
+      </div>
+      <div class="timeline" id="education-timeline"></div>
+    </div>
+  </section>
+
+  <div class="pixel-divider"></div>
+
+  <!-- ==============================
+       SKILLS SECTION
+       ============================== -->
+  <section id="skills" class="section section-hidden">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// tech stack</span>
+        <h2 class="section-title">SKILLS</h2>
+      </div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </div>
+  </section>
+
+  <div class="pixel-divider"></div>
+
+  <!-- ==============================
+       PROJECTS SECTION
+       ============================== -->
+  <section id="projects" class="section section-hidden">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// what i've built</span>
+        <h2 class="section-title">PROJECTS</h2>
+      </div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <div class="pixel-divider"></div>
+
+  <!-- ==============================
+       LEETCODE SECTION
+       ============================== -->
+  <section id="leetcode" class="section section-hidden">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// competitive coding</span>
+        <h2 class="section-title">LEETCODE</h2>
+      </div>
+      <div class="leetcode-section">
+        <div class="leetcode-card">
+          <div class="leetcode-header">
+            <span class="leetcode-icon">⚡</span>
+            <span class="leetcode-title">LIVE STATS</span>
+          </div>
+          <div id="leetcode-content">
+            <div class="lc-loading">Fetching LeetCode stats<span id="lc-dots">...</span></div>
+          </div>
+          <div class="leetcode-link" style="margin-top: 20px;" id="leetcode-profile-link"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pixel-divider"></div>
+
+  <!-- ==============================
+       INTERNSHIP SECTION
+       ============================== -->
+  <section id="internship" class="section section-hidden">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// work experience</span>
+        <h2 class="section-title">INTERNSHIP</h2>
+      </div>
+      <div id="internship-container"></div>
+    </div>
+  </section>
+
+  <div class="pixel-divider"></div>
+
+  <!-- ==============================
+       ACHIEVEMENTS SECTION
+       ============================== -->
+  <section id="achievements" class="section section-hidden">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// milestones</span>
+        <h2 class="section-title">ACHIEVEMENTS</h2>
+      </div>
+      <div class="achievements-grid" id="achievements-grid"></div>
+    </div>
+  </section>
+
+  <div class="pixel-divider"></div>
+
+  <!-- ==============================
+       CONTACT / SOCIALS SECTION
+       ============================== -->
+  <section id="contact" class="section section-hidden">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// let's connect</span>
+        <h2 class="section-title">CONTACT</h2>
+      </div>
+      <div class="contact-content">
+        <p class="contact-text">
+          I'm always open to discussing new projects, collaborations,
+          research opportunities, or just having a tech conversation.
+          Feel free to reach out!
+        </p>
+        <a href="" class="contact-email" id="contact-email"></a>
+        <div class="social-links" id="social-links-container"></div>
+        <a href="" class="btn-retro" id="contact-cta">[ SAY HELLO ]</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       FOOTER
+       ============================== -->
+  <footer>
+    <p class="footer-text">
+      Designed & Built by <span class="highlight" id="footer-name"></span> · © 2025 · All Rights Reserved
+    </p>
+  </footer>
+
+  <!-- Cursor Trail Elements -->
+  <div class="cursor-dot" id="cursor-dot-1"></div>
+  <div class="cursor-dot" id="cursor-dot-2"></div>
+  <div class="cursor-dot" id="cursor-dot-3"></div>
+
+  <!-- LOAD CONFIG FIRST, THEN SCRIPT -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
