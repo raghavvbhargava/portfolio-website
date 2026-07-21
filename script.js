@@ -33,7 +33,12 @@ document.addEventListener('DOMContentLoaded', () => {
     aboutHTML += `<span class="output">&nbsp;</span>`;
     aboutHTML += `<p><span class="prompt">raghav@dev:~$</span> <span class="command">cat contact.txt</span></p>`;
     aboutHTML += `<span class="output">📧 ${CONFIG.email}</span>`;
-    aboutHTML += `<span class="output">📱 ${CONFIG.phone}</span>`;
+    if (CONFIG.location) {
+      aboutHTML += `<span class="output">📍 ${CONFIG.location}</span>`;
+    }
+    if (CONFIG.openToWork) {
+      aboutHTML += `<span class="output" style="color: var(--neon-green);">⚡ STATUS: Open to Opportunities (Winter Internship Jan-July 2027)</span>`;
+    }
     aboutTerminal.innerHTML = aboutHTML;
 
     // ── Education Timeline ──
