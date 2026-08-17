@@ -114,36 +114,36 @@ const CONFIG = {
   // ──────────────────────────────────
   projects: [
     {
-      name: "AI Based Medical Report Generation",
+      name: "AI-Based Medical Report Generation Using Trained Multimodal Models",
       bullets: [
-        "End-to-end multimodal AI system for telemedicine integrating audio, image & text data using ML/DL models and late fusion.",
-        "Automated report generation pipeline using LLMs (BART, FLAN-T5) for structured medical reports."
+        "Developed a multimodal healthcare intelligence system integrating audio, medical imaging, and clinical text data.",
+        "Implemented multimodal fusion and automated medical report generation for diagnostic support."
       ],
-      tech: ["Python", "PyTorch", "Hugging Face", "BART", "FLAN-T5", "spaCy", "scikit-learn"]
+      tech: ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "Hugging Face", "Pandas", "NumPy", "NLP", "Computer Vision", "Deep Learning"]
     },
     {
-      name: "Autonomous CarBot",
+      name: "Autonomous CarBot: AI-Assisted Embedded Navigation System",
       bullets: [
-        "Low-cost autonomous robotic vehicle for real-time lane detection and obstacle avoidance.",
-        "Integrated computer vision, camera, ultrasonic sensors & IMU for AI-assisted navigation on Raspberry Pi."
+        "Built an autonomous robotic vehicle for lane detection, obstacle avoidance, and real-time navigation.",
+        "Implemented computer vision, sensor fusion, and embedded AI on Raspberry Pi for intelligent decision-making."
       ],
-      tech: ["Python", "OpenCV", "Raspberry Pi 5", "CNNs", "GPIO", "IMU"]
+      tech: ["Python", "OpenCV", "NumPy", "Raspberry Pi 5", "CNNs", "GPIO", "Ultrasonic Sensors", "IMU"]
     },
     {
-      name: "Automated Marketing Content Generation",
+      name: "Modular Research Paper RAG Assistant",
       bullets: [
-        "Scalable hybrid system for automated marketing content using generative AI models.",
-        "Integrated Python image/video processing, n8n workflow automation, and microservice-driven enhancement."
+        "Developed a RAG-based Research Assistant for semantic search and question answering over research papers.",
+        "Implemented document chunking, embedding generation, and vector retrieval using LangChain, FAISS, ChromaDB, and Gemini."
       ],
-      tech: ["FastAPI", "Docker", "DALL·E 3", "OpenCV", "n8n", "FFmpeg"]
+      tech: ["Python", "LangChain", "Gemini", "HuggingFace", "FAISS", "ChromaDB"]
     },
     {
       name: "Urban Mobility Analysis Using Big Data",
       bullets: [
-        "Scalable big data analytics pipeline combining public transit GTFS data with simulated ride-sharing datasets.",
-        "Distributed processing and ML models for urban mobility, pricing, demand surges & service reliability."
+        "Built a scalable transportation analytics pipeline for large-scale public transit and ride-sharing data.",
+        "Leveraged machine learning to analyze demand patterns, pricing trends, and service performance."
       ],
-      tech: ["PySpark", "Apache Spark", "MongoDB", "Scikit-learn", "GTFS"]
+      tech: ["Python", "Apache Spark", "PySpark", "MongoDB", "Pandas", "NumPy", "Scikit-learn", "GTFS"]
     }
   ],
 
