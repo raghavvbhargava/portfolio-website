@@ -17,10 +17,11 @@ const CONFIG = {
   initials: "R.B",
   title: "4th Year B.Tech CSE (AI/DS) · Class of 2027",
   email: "raghavbhargava684@gmail.com",
+  phone: "+91 7014 7017 35",
   location: "Gurugram, Haryana",
   openToWork: true,
   profileImage: "assets/profile.jpg",
-  cvFile: "RaghavBhargava-CV.pdf",
+  cvFile: "RaghavBhargava-CV-TECH.pdf",
 
   // Typed roles that cycle in the hero section
   typedRoles: [
@@ -40,12 +41,12 @@ const CONFIG = {
   about: {
     bio: [
       "I'm a 4th year B.Tech Computer Science student specializing in Artificial Intelligence & Data Science, passionate about building intelligent systems that solve real-world problems.",
-      "From developing AI-powered medical report generators to building autonomous navigation systems, I thrive at the intersection of machine learning, computer vision, and software development.",
+      "From building multi-agent research assistants to autonomous navigation systems and geospatial analytics pipelines, I thrive at the intersection of machine learning, computer vision, and software development.",
       "Currently seeking a winter internship (Jan–July 2027) in AI/ML, Data Science, or Software Development roles."
     ],
     interests: [
-      "Deep Learning", "Computer Vision", "NLP", "Big Data Analytics",
-      "Generative AI", "Robotics", "Full-Stack Development"
+      "Deep Learning", "Computer Vision", "NLP", "Generative AI",
+      "Multi-Agent Systems", "RAG", "Big Data Analytics", "Full-Stack Development"
     ]
   },
 
@@ -55,7 +56,7 @@ const CONFIG = {
   education: [
     {
       year: "2023 — 2027",
-      degree: "B.Tech, CSE (AI/DS)",
+      degree: "B.Tech, CSE (AI & Data Science)",
       detail: "CGPA: 7.25",
       extra: "Specialization in Artificial Intelligence & Data Science"
     },
@@ -78,33 +79,45 @@ const CONFIG = {
   // ──────────────────────────────────
   skills: {
     languages: [
-      { name: "Python",      level: 90, color: "amber" },
-      { name: "Java",        level: 80, color: "green" },
-      { name: "JavaScript",  level: 75, color: "amber" },
-      { name: "C / C++",     level: 70, color: "green" },
-      { name: "SQL",         level: 75, color: "blue"  },
-      { name: "R",           level: 55, color: "amber" },
-      { name: "HTML / CSS",  level: 85, color: "green" }
+      { name: "Python",      level: 92, color: "amber" },
+      { name: "Java",        level: 82, color: "green" },
+      { name: "C++",         level: 78, color: "green" },
+      { name: "C",           level: 72, color: "green" },
+      { name: "SQL",         level: 80, color: "blue"  },
+      { name: "R",           level: 60, color: "amber" }
     ],
     frameworks: [
-      { name: "TensorFlow",  level: 80, color: "amber" },
-      { name: "PyTorch",     level: 78, color: "green" },
-      { name: "OpenCV",      level: 82, color: "blue"  },
-      { name: "React",       level: 65, color: "amber" },
-      { name: "Node.js",     level: 60, color: "green" }
+      { name: "TensorFlow",               level: 82, color: "amber" },
+      { name: "PyTorch",                  level: 85, color: "green" },
+      { name: "Scikit-learn",             level: 84, color: "blue"  },
+      { name: "OpenCV",                   level: 82, color: "blue"  },
+      { name: "Hugging Face Transformers",level: 86, color: "amber" },
+      { name: "Pandas",                   level: 88, color: "green" },
+      { name: "NumPy",                    level: 88, color: "blue"  },
+      { name: "spaCy",                    level: 72, color: "amber" },
+      { name: "Google ADK",               level: 70, color: "green" },
+      { name: "CrewAI",                   level: 72, color: "blue"  },
+      { name: "Pydantic",                 level: 74, color: "amber" },
+      { name: "FastAPI",                  level: 76, color: "green" }
     ],
     databases: [
-      { name: "MySQL",       level: 80, color: "blue"  },
-      { name: "MongoDB",     level: 70, color: "green" },
-      { name: "Linux",       level: 72, color: "amber" },
-      { name: "Docker",      level: 55, color: "blue"  },
-      { name: "Git / GitHub",level: 78, color: "amber" }
+      { name: "MySQL",            level: 80, color: "blue"  },
+      { name: "MongoDB",          level: 74, color: "green" },
+      { name: "SQLite",           level: 76, color: "amber" },
+      { name: "Linux",            level: 78, color: "amber" },
+      { name: "Git",              level: 82, color: "green" },
+      { name: "Docker",           level: 62, color: "blue"  },
+      { name: "Raspberry Pi",     level: 72, color: "amber" },
+      { name: "Microsoft Excel",  level: 80, color: "green" },
+      { name: "MCP",              level: 70, color: "blue"  },
+      { name: "A2A Protocol",     level: 68, color: "amber" }
     ],
     concepts: [
-      "OOP", "Computer Org & Arch", "Software Engineering",
-      "Operating Systems", "Machine Learning", "Deep Learning",
-      "NLP", "Computer Vision", "Big Data Analytics",
-      "Data Structures", "Algorithms"
+      "Machine Learning", "Deep Learning", "Generative AI", "NLP",
+      "Computer Vision", "Multimodal AI", "Feature Engineering",
+      "Model Evaluation", "RAG", "Big Data Analytics",
+      "Data Structures & Algorithms", "OOP", "Operating Systems",
+      "Software Engineering", "Computer Org & Arch", "DBMS"
     ]
   },
 
@@ -114,12 +127,12 @@ const CONFIG = {
   // ──────────────────────────────────
   projects: [
     {
-      name: "AI-Based Medical Report Generation Using Trained Multimodal Models",
+      name: "Athena: Local-First Multi-Agent Research Assistant",
       bullets: [
-        "Developed a multimodal healthcare intelligence system integrating audio, medical imaging, and clinical text data.",
-        "Implemented multimodal fusion and automated medical report generation for diagnostic support."
+        "Developed a multi-agent research assistant for automated research, analysis, and report generation.",
+        "Implemented agent orchestration, persistent state management, and evidence validation."
       ],
-      tech: ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "Hugging Face", "Pandas", "NumPy", "NLP", "Computer Vision", "Deep Learning"]
+      tech: ["Python", "Google ADK", "CrewAI", "A2A", "MCP", "SQLite", "RAG", "Pydantic"]
     },
     {
       name: "Autonomous CarBot: AI-Assisted Embedded Navigation System",
@@ -130,12 +143,12 @@ const CONFIG = {
       tech: ["Python", "OpenCV", "NumPy", "Raspberry Pi 5", "CNNs", "GPIO", "Ultrasonic Sensors", "IMU"]
     },
     {
-      name: "Modular Research Paper RAG Assistant",
+      name: "Blinkit Dark Store Placement Optimizer (Gurgaon)",
       bullets: [
-        "Developed a RAG-based Research Assistant for semantic search and question answering over research papers.",
-        "Implemented document chunking, embedding generation, and vector retrieval using LangChain, FAISS, ChromaDB, and Gemini."
+        "Addressed the NP-hard facility location problem of optimally placing dark stores for 10-minute grocery delivery across Gurgaon without access to proprietary order data.",
+        "Built a 6-layer geospatial pipeline using weighted K-Means and a 5-factor demand scoring model, achieving ~94% match score against 15 real Blinkit store locations with real road-network routing via OSRM."
       ],
-      tech: ["Python", "LangChain", "Gemini", "HuggingFace", "FAISS", "ChromaDB"]
+      tech: ["Python", "Streamlit", "scikit-learn", "Folium", "OSRM", "Plotly", "SciPy", "Pandas"]
     },
     {
       name: "Urban Mobility Analysis Using Big Data",
@@ -165,10 +178,11 @@ const CONFIG = {
       org: "BML Munjal University",
       period: "June 2025 — August 2025",
       bullets: [
-        "Developed a Generative AI–based NLP system for clinical text summarization and biomedical NER using FLAN-T5, BART, BioGPT, and BioBERT.",
-        "Fine-tuned BioBERT and benchmarked LLMs for long clinical documents; evaluated using ROUGE, METEOR, BERTScore, and F1."
+        "Developed biomedical NLP pipelines for medical entity recognition and clinical text summarization.",
+        "Fine-tuned and evaluated BioBERT, FLAN-T5, BART, and BioGPT on healthcare datasets.",
+        "Built end-to-end ML workflows using Python, PyTorch, and Hugging Face Transformers."
       ],
-      tech: ["FLAN-T5", "BART", "BioGPT", "BioBERT", "NLP", "NER"]
+      tech: ["BioBERT", "FLAN-T5", "BART", "BioGPT", "PyTorch", "Hugging Face", "NLP", "NER"]
     }
   ],
 
@@ -180,17 +194,32 @@ const CONFIG = {
     {
       emoji: "🥊",
       title: "OPERATIONS HEAD",
-      desc: "Wellness & Fight Club — Organized events and regular boxing classes for the club."
-    },
-    {
-      emoji: "📜",
-      title: "COURSERA CERTIFIED",
-      desc: "Multiple certifications in Artificial Intelligence and Design Thinking from Coursera."
+      desc: "Wellness & Fight Club — Organized club events and boxing sessions."
     },
     {
       emoji: "🤝",
       title: "SPONSORSHIP TEAM",
-      desc: "Propoel Pitchfest — Assisted in fundraising and managing sponsor relationships."
+      desc: "Propel Pitchfest — Assisted fundraising and sponsor management."
+    },
+    {
+      emoji: "📊",
+      title: "BRITISH AIRWAYS JOB SIM",
+      desc: "Data Science Job Simulation — Forage, 2026."
+    },
+    {
+      emoji: "💻",
+      title: "HPE JOB SIMULATION",
+      desc: "Software Engineering Job Simulation — Forage, 2026."
+    },
+    {
+      emoji: "📈",
+      title: "TATA JOB SIMULATION",
+      desc: "GenAI Powered Data Analytics Job Simulation — Forage, 2026."
+    },
+    {
+      emoji: "📜",
+      title: "COURSERA CERTIFIED",
+      desc: "Multiple certifications in Artificial Intelligence and Design Thinking."
     }
   ],
 
@@ -219,6 +248,11 @@ const CONFIG = {
       name: "Email",
       url: "mailto:raghavbhargava684@gmail.com",
       icon: "M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67zM22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z"
+    },
+    {
+      name: "Phone",
+      url: "tel:+917014701735",
+      icon: "M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
     }
   ],
 

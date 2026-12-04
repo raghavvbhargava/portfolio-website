@@ -33,6 +33,9 @@ document.addEventListener('DOMContentLoaded', () => {
     aboutHTML += `<span class="output">&nbsp;</span>`;
     aboutHTML += `<p><span class="prompt">raghav@dev:~$</span> <span class="command">cat contact.txt</span></p>`;
     aboutHTML += `<span class="output">📧 ${CONFIG.email}</span>`;
+    if (CONFIG.phone) {
+      aboutHTML += `<span class="output">📱 ${CONFIG.phone}</span>`;
+    }
     if (CONFIG.location) {
       aboutHTML += `<span class="output">📍 ${CONFIG.location}</span>`;
     }
@@ -154,7 +157,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const socialsContainer = document.getElementById('social-links-container');
     socialsContainer.innerHTML = CONFIG.socials.map((s, i) => `
-      <a href="${s.url}" target="${s.url.startsWith('mailto') ? '_self' : '_blank'}" rel="noopener" class="social-link" id="social-${s.name.toLowerCase().replace(/\s+/g, '-')}">
+      <a href="${s.url}" target="${/^(mailto|tel):/.test(s.url) ? '_self' : '_blank'}" rel="noopener" class="social-link" id="social-${s.name.toLowerCase().replace(/\s+/g, '-')}">
         <svg viewBox="0 0 24 24"><path d="${s.icon}"/></svg>
         ${s.name}
       </a>
